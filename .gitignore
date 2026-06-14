@@ -1,0 +1,21 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Data (volum mare)
+data/
+
+# Fișiere test temporare
+test_*.txt
+pdf*_text.txt
+
+# Alembic
+*.db
